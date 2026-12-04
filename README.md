@@ -148,7 +148,7 @@ My work spans three core technical tracks: **Industrial & Technical Project Mana
 
 ## Professional Background
 
-11 years of technical project engineering and management in the oil & gas industry, a BS in Chemical Engineering, and a Master’s in International Business. My engineering foundation centers on process flows, root-cause diagnostics, and capital project delivery. Having managed complex technical scopes and cross-functional stakeholders, I approach analytics not as isolated charts, but as end-to-end business systems: translating operational requirements into structured data models, auditing metric integrity, and delivering decision-ready reporting
+10+ years of technical project engineering and management in the oil & gas industry, a BS in Chemical Engineering, and a Master’s in International Business. My engineering foundation centers on process flows, root-cause diagnostics, and capital project delivery. Having managed complex technical scopes and cross-functional stakeholders, I approach analytics not as isolated charts, but as end-to-end business systems: translating operational requirements into structured data models, auditing metric integrity, and delivering decision-ready reporting
 
 ## Currently Developing
 
